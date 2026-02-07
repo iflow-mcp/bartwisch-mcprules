@@ -1,0 +1,4 @@
+[2026-02-07 00:12:38] [INFO] 开始分析项目...
+[2026-02-07 00:12:40] [INFO] 项目类型判定: Node.js MCP服务端项目
+[2026-02-07 00:12:58] [INFO] 包名已记录: @iflow-mcp/bartwisch-mcprules
+[2026-02-07 00:13:13] [INFO] 本地测试成功，环境变量: RULES_FILE_PATH=/app/auto-mcp-upload/data/3816/global_rules.md
